@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Данные
+*.csv
+*.db
+*.sqlite
